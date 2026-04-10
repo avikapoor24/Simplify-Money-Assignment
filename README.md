@@ -182,7 +182,7 @@ Uncomment the real API section and remove mock logic.
 
 ## 👨‍💻 Author
 
-**Teghdeep Kapoor**
+**Avi Kapoor**
 
 ---
 
